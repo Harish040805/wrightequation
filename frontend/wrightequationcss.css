@@ -1,0 +1,30 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f4fff4}
+#app{display:flex;gap:2.5%;padding:2.5%;height:100vh}
+#canvasContainer{position:relative;width:100%;height:100%;background-color: #fff;border-radius: 20px;border: 2px  solid #000;}
+#gridCanvas,#drawCanvas{position:absolute;inset:0;border-radius: 20px;}
+#sidePanel{width:35%;background:#ffffff;border:2px solid #2e7d32;border-radius:10px;padding:15px;display:flex;flex-direction:column;
+    gap:12px}
+h2{margin:0;text-align:center;color:#2e7d32}
+h3{margin:6px 0;text-align:center;color:#2e7d32}
+button {padding: 10px 16px;border: none;border-radius: 6px;cursor: pointer;font-weight: 500;transition: all 0.2s ease;}
+button.green {background: #e8f5e9;color: #2e7d32; border: 2px solid #2e7d32;}
+button.green:hover {background: #1b5e20; color: #e8f5e9;}
+button.green.active {background: #145a0f;}
+button.dark {background: #000;color: white; border: 2px solid #000;}
+button.dark:hover {background: #f0f0f0; color: #444444; border: 2px solid #000;}
+button.dark.active {background: #f0f0f0; color: #444444; border: 2px solid #000;}
+button.light {background: #e8f5e9;color: #2e7d32;border: 1px solid #2e7d32;}
+button.light:hover {background: #d0efd1;}
+button.light.active {background: #b2e6b0;}
+canvas{width:100%;height:100%;cursor:crosshair}
+#toolsGroup{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+#colorGroup{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+#actionGroup{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:8px}
+#outputContainer{flex:1;border:2px dashed #2e7d32;border-radius:8px;padding:10px;background:#f9fff9;overflow:auto}
+#outputBox{width:100%;height:100%;border:none;outline:none;resize:none;background:transparent;font-size:14px;color:#000}
+.floating-btn {position: fixed;bottom: 30px;left: 30px;width: 60px;height: 60px;background-color: #2a9c3d;color: white;
+    border-radius: 50px;text-align: center;box-shadow: 2px 2px 10px rgba(0,0,0,0.3);z-index: 1000;display: flex;align-items: center;
+    justify-content: center;text-decoration: none;transition: transform 0.3s, background-color 0.3s;border: none;cursor: pointer;}
+.floating-btn:hover {background-color: #1d822e;}
+.floating-btn span {font-family: Arial, sans-serif;font-weight: bold;font-size: 14px;}

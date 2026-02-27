@@ -1,0 +1,50 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+    <head> 
+        <meta charset="UTF-8"> 
+        <title>WRight Equation (Equation Framer)</title> 
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+        <link rel="stylesheet" href="wrightequationcss.css"> 
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.8.0/sql-wasm.js"></script> 
+    </head> 
+    <body> 
+        <a href="C:\Users\HP\OneDrive\Desktop\wright_equation_app\instructions.html" target="self" class="floating-btn"> 
+            <span>Help❔</span> 
+        </a> 
+        <div id="app"> 
+            <div id="canvasContainer">
+                <canvas id="gridCanvas"></canvas>
+                <canvas id="drawCanvas"></canvas>
+            </div> 
+            <div id="sidePanel"> 
+                <h2>WRight Equation</h2> 
+                <div id="toolsGroup"> 
+                    <button class="light" data-tool="freehand">Freehand 🫳</button> 
+                    <button class="light" data-tool="line">Straight Line ➖</button> 
+                    <button class="light" data-tool="curve">Curve ╰</button> 
+                    <button class="light" data-tool="triangle">Triangle 🔺</button> 
+                    <button class="light" data-tool="circle">Circle 🔘</button> 
+                    <button class="light" data-tool="eraser">Eraser 🧼</button> 
+                    <button class="light" data-tool="rect">Rectangle ⬜</button> 
+                </div> 
+                <div id="colorGroup"> 
+                    <button class="dark" data-color="#000">Black ⚫</button> 
+                    <button class="green" data-color="#2e7d32">Green 🟢</button> 
+                </div> 
+                <div id="actionGroup"> 
+                    <button class="light" id="undo">Undo ↻</button> 
+                    <button class="light" id="redo">Redo ↺</button> 
+                    <button class="light" id="reset">Reset ⟳</button> 
+                    <button class="light" id="zoomIn">Zoom +</button> 
+                    <button class="light" id="zoomOut">Zoom −</button> 
+                    <button id="aiCalculateBtn" class="light">Calculate</button> 
+                </div> 
+                <div id="outputContainer"> 
+                    <h3>Output</h3> 
+                    <textarea id="outputBox" placeholder="Equation / Output will appear here..."></textarea> 
+                </div> 
+            </div> 
+        </div> 
+        <script src="wrightequationjs.js"></script> 
+    </body> 
+</html>
